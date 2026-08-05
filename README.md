@@ -124,11 +124,7 @@ Search mode evaluates candidate masks by simulating all loaded benchmark traces 
 
 More detail is available in [`docs/DESIGN_NOTES.md`](docs/DESIGN_NOTES.md).
 
-## Verification
 
-The unchanged source was compiled with its original Makefile and checked against all four combinations of the two released cache configurations and two released reference traces. Each generated report passed the supplied verifier. The raw pass summary is retained in [`verification/released-test-summary.txt`](verification/released-test-summary.txt); the course verifier binary itself is not redistributed.
-
-The source hashes and preservation status are recorded in [`ORIGINAL_FILE_MANIFEST.tsv`](ORIGINAL_FILE_MANIFEST.tsv).
 
 ## Project scope
 
