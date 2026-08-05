@@ -1,0 +1,25 @@
+Address bits: 8
+Block size: 4
+Cache sets: 4
+Associativity: 1
+
+Offset bit count: 2
+Indexing bit count: 2
+Indexing bits: 5 4
+
+.benchmark conflict_pattern
+00000000 miss
+00010000 miss
+00100000 miss
+00110000 miss
+00000000 hit
+00010000 hit
+00100000 hit
+00110000 hit
+00000000 hit
+00010000 hit
+00100000 hit
+00110000 hit
+.end
+
+Total cache miss count: 4
