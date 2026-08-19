@@ -35,11 +35,9 @@ This implementation represents the chosen index positions with a bit mask. In se
 │   └── search.rpt                  # Generated with --search
 ├── docs/
 │   ├── DESIGN_NOTES.md
-│   └── SOURCE_PRESERVATION.md
+│   └── Final_Project_Report_蔡定宇_112006265.pdf
 ├── verification/
 │   └── released-test-summary.txt
-├── ORIGINAL_FILE_MANIFEST.tsv
-└── .gitignore
 ```
 
 ## Build
