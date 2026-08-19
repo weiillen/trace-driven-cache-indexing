@@ -26,18 +26,19 @@ This implementation represents the chosen index positions with a bit mask. In se
 .
 ├── project.cpp                     # Original implementation, unchanged
 ├── Makefile                        # Original build file, unchanged
+│── README.md
 ├── examples/
 │   ├── cache-demo.org              # Portfolio-added cache configuration
 │   ├── conflict-trace.lst          # Portfolio-added conflict trace
-│   └── README.md
+│   ├── README.md
+│   
 ├── results/
 │   ├── lsb.rpt                     # Generated with --lsb
 │   └── search.rpt                  # Generated with --search
 ├── docs/
 │   ├── DESIGN_NOTES.md
 │   └── Final_Project_Report_蔡定宇_112006265.pdf
-├── verification/
-│   └── released-test-summary.txt
+
 ```
 
 ## Build
